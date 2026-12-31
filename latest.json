@@ -1,11 +1,11 @@
 {
-  "version": "2.15.1",
-  "notes": "- Fixed: A Saved Sets file from someone else can no longer make WallShift contact a network address or leave the window blank.\r\n- Changed: A picture on a network share opens only when its folder is in your library.\r\n- Changed: The color script and library folders are trusted only after you pick them in WallShift. If you update from 2.5.0 or older, pick them again.\r\n- Fixed: A wallpaper that fails to apply never costs you the original picture.\r\n- Fixed: Other Windows accounts on the PC can no longer control WallShift, and it still starts its Stream Deck connection when another program has the usual port.\r\n- Fixed: Moving a picture to a shared library folder can no longer overwrite a file somewhere else.",
-  "pub_date": "2026-12-31T16:37:34Z",
+  "version": "2.15.2",
+  "notes": "- Fixed: Revert brings back your original picture with its edits. Before, the title could turn into a long code, and a set saved after a Revert kept a finished copy instead of your picture.\r\n- If a title still shows a code after this update, apply a saved set or pick that picture again.",
+  "pub_date": "2026-12-31T18:28:07Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTanVmbVZsZjNQQklvVlJRc2xVOHVUc3lxdGxXeG9jRytqYkxXR3NDOUt6WXhKaHhMVU5zVWlBNWVZZktyM3JlV2E4Vnc1dTNwTGdOOStYZXNFLzQyK0YxZmN3UU4xR0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzMzODczCWZpbGU6V2FsbFNoaWZ0XzIuMTUuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4xNS4xCmFCcS9BUEVUTzVoU1hnL2FCU2JNN2RMWHRoL3VIaXVmTHp2elRMcXZOejZDYnhjMk9vNmE2QUpScFRGbWFoUWRSV1NyWmdCWUF3UFBsR3YyZzI1VkFnPT0K",
-      "url": "https://github.com/ShortFlip/wallshift-releases/releases/download/v2.15.1/WallShift_2.15.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTanVmbVZsZjNQQk9JV2dWT25KVHc4M09DWGtadFdsR2lBQ21xd05kWDUybEN4SzRKM0t2bWhseFQvWkRadE15ZGpOZWhQNkVsVEtaQTA1TzNubTdCemRLMGljRThhL2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzM4NDQ0CWZpbGU6V2FsbFNoaWZ0XzIuMTUuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4xNS4yCnhQbTVjRW9JNXF1OVJtR3JPS1lDRjVjOUVCZlJudXYyTlBhMXN5S09ncHhDY2FSTDhVUDE2ckJmRzhrWmVNcU9jVUcwdDkzSTFJTUxERXhMYmxIWERnPT0K",
+      "url": "https://github.com/ShortFlip/wallshift-releases/releases/download/v2.15.2/WallShift_2.15.2_x64-setup.exe"
     }
   }
 }
