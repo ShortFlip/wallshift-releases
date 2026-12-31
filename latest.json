@@ -1,11 +1,11 @@
 {
-  "version": "2.15.0",
-  "notes": "- New: WallShift updates itself again. It checks when it starts, and Settings › Advanced › Updates has the button. Versions older than 2.15.0 need this one installed by hand first.\r\n- New: Move To Library can name every picture with a local model, and falls back to the provider's description.\r\n- Fixed: On Desk marks a saved set only after every picture in it reached its monitor.\r\n- Fixed: Surprise no longer says it worked when it picked nothing.\r\n- Fixed: Online results that already arrived stay when a later page fails.\r\n- Fixed: Pictures that could not be read are no longer saved with a wrong mood and color.\r\n- Lighter: The window gives memory back while it is hidden.",
-  "pub_date": "2026-12-30T00:58:52Z",
+  "version": "2.15.1",
+  "notes": "- Fixed: A Saved Sets file from someone else can no longer make WallShift contact a network address or leave the window blank.\r\n- Changed: A picture on a network share opens only when its folder is in your library.\r\n- Changed: The color script and library folders are trusted only after you pick them in WallShift. If you update from 2.5.0 or older, pick them again.\r\n- Fixed: A wallpaper that fails to apply never costs you the original picture.\r\n- Fixed: Other Windows accounts on the PC can no longer control WallShift, and it still starts its Stream Deck connection when another program has the usual port.\r\n- Fixed: Moving a picture to a shared library folder can no longer overwrite a file somewhere else.",
+  "pub_date": "2026-12-31T16:37:34Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTanVmbVZsZjNQQkJzY3V1Wjg2OEYvQnJaTWJnQk9qWW1DYXpVSkVzdHBUdWx0TGQ3aVcyVHNoTUFueHlveG1xNUV0R0JDODFsZHZOK3gyb2Z0d1UvVXRtR1NyMWxhMkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTczMjkzCWZpbGU6V2FsbFNoaWZ0XzIuMTUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4xNS4wCnlkOFJGTE0wUWw0MXNUb1RLalRHd0h1MTl4bDcrdjlIbE0zZmVJd0oyNkpNUnY0ZG5LSE9KRkptNXVqaCtSV1Z6ZDc0cGZ4blRsbU5BZjA3ZExDc0J3PT0K",
-      "url": "https://github.com/ShortFlip/wallshift-releases/releases/download/v2.15.0/WallShift_2.15.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTanVmbVZsZjNQQklvVlJRc2xVOHVUc3lxdGxXeG9jRytqYkxXR3NDOUt6WXhKaHhMVU5zVWlBNWVZZktyM3JlV2E4Vnc1dTNwTGdOOStYZXNFLzQyK0YxZmN3UU4xR0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzMzODczCWZpbGU6V2FsbFNoaWZ0XzIuMTUuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4xNS4xCmFCcS9BUEVUTzVoU1hnL2FCU2JNN2RMWHRoL3VIaXVmTHp2elRMcXZOejZDYnhjMk9vNmE2QUpScFRGbWFoUWRSV1NyWmdCWUF3UFBsR3YyZzI1VkFnPT0K",
+      "url": "https://github.com/ShortFlip/wallshift-releases/releases/download/v2.15.1/WallShift_2.15.1_x64-setup.exe"
     }
   }
 }
